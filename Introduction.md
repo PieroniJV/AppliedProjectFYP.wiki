@@ -1,6 +1,3 @@
-# Welcome to the Project Wiki
-This wiki outlines the details of the project.
-
 ## Project Name and Members
 **Project Name:** ShareWay
 
