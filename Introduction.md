@@ -14,8 +14,3 @@ A carpooling app designed for students that facilitates rides to and from colleg
 2. Book a ride that's available.
 3. Check out details on the driver such as their name, where they live, personality traits ect.
 4. Able to offer an open ride to other students.
-
-
-
-## Current Status of Project
-Project Proposals have been submitted. Currently completing a wireframe for the app.
