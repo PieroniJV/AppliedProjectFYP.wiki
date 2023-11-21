@@ -1,3 +1,3 @@
-Project Proposals have been submitted. Currently completing a wireframe for the app.
+Project Proposals have been submitted. Completed a wireframe for the app. Finished Product Survey and got over 30 responses. Completed first sprint and now onto second sprint. 
 
-**Current:** Wireframe mostly done. Finishing up the product survey and getting it ready to send for public. Basic front-end and basic back-end for the app started. 
+**Current:** Creating Homepage full of list of drivers and connecting back-end to database.
