@@ -1,6 +1,10 @@
 ##  Log of Meetings and summary of work/discussion:
-* ...
-* ...
+* ### 25/09/2023 - Meeting 1
+1. Initial brainstorming: 
+Start from scratch a brand new project and idea. Work with React, AWS, AI related topics. 
+2. Next step is to look into Cybersecurity, cloud development and database. 
+3. It is established that we will use React or similar for front-end and Python for back-end. 
+* 
 
 ## Next steps:
 
