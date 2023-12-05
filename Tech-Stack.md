@@ -5,11 +5,11 @@
 3. Typescript
 
 ### Back-End
-1. Python
-2. Python frameworks
-> Pymongo
-> Flask
-> Bcrypt
+* Python
+* Python frameworks:
+** Pymongo
+** Flask
+** Bcrypt
 
 ### Database
 MongoDB
