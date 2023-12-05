@@ -7,9 +7,9 @@
 ### Back-End
 1. Python
 2. Python frameworks
-2.1 Pymongo
-2.2 Flask
-2.3 Bcrypt
+> Pymongo
+> Flask
+> Bcrypt
 
 ### Database
 MongoDB
