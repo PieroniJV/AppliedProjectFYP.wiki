@@ -6,9 +6,8 @@
 
 ### Front-End(Josh):
 (Updated on 05/12/23)
-* ... 
-* ...
-* ...
+* Adjust Font Size of Text for Front-End pages
+* Adjust colours of Front-End pages
 
 ### Back-End(Jose):
 (Updated on 05/12/23)
