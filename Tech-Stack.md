@@ -1,18 +1,18 @@
-## Tech Stack
-### Front-End
+# Tech Stack
+
+***
+
+## Front-End
 1. Ionic Framework
 2. Angular 
 3. Typescript
 
-### Back-End
+## Back-End
 * Python
-* Python frameworks:
-** Pymongo
-** Flask
-** Bcrypt
+* Python frameworks: Pymongo, Flask, Bcrypt...
 
-### Database
+## Database
 MongoDB
 
-### Cloud Services
+## Cloud Services
 AWS
