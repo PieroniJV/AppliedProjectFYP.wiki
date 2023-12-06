@@ -78,25 +78,11 @@ Start from scratch a brand new project and idea. Work with React, AWS, AI relate
 1. Database design and deployment on AWS via Atlas.
 2. User model design and testing. 
 3. Database app can add users to the database online.
-* ### Next meeting - Meeting 12
+4. Reviewing Josh's initial login and registration page.
+* ### 06/12/2023 - Meeting 12
 
 ***
 
-
-
-
-
-
-## Next steps:
-
-### Front-End(Josh):
-(Updated on 05/12/23)
-* Adjust Font Size of Text for Front-End pages.
-* Adjust colours of Front-End pages.
-* ...
-
-### Back-End(Jose):
-(Updated on 05/12/23)
-* Create driver model for DB.
-* Design database API.
-* ...
+1. Reviewing GitHub tasks and features.
+2. Setting out tasks for sprint 2, due on the 18th of December.
+3. Setting out next steps for sprint 3 and forward. 
