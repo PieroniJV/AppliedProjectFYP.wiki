@@ -158,7 +158,10 @@
 	1. Store (register) and retrieve (My Profile) the rest of the registration fields in user-details (may need to implement other database interfaces into MockDatabase??)
 	2. Setup AWS
 	3. Complete Tech Review
-        
 
+* ### 26/4/2024 - Project Update #2
+***
+![image](https://github.com/PieroniJV/AppliedProjectFYP/assets/80922592/47100c8d-2997-41fd-aca7-e412fe48212e)
 
+Finished the final year project.
 
