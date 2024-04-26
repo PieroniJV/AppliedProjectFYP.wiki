@@ -1,7 +1,9 @@
 ## Project Name and Members
 **Project Name:** ShareWay
 
-**Project Members:** Joshua Uzell, Jose Pieroni dos santos
+**Project Members:** 
+* Joshua Uzell
+* Jose Pieroni Dos Santos (has retired from team)
 
 ***
 
@@ -15,4 +17,3 @@ A carpooling app designed for students that facilitates rides to and from colleg
 4. User get a list of rides either coming from or going to college.
 5. User can check out details on the driver such as their name, personality traits and etc.
 6. Users can "request" to take this ride.
-7. After ride is complete, user reviews the experience. This is only seem by the system.
