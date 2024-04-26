@@ -36,6 +36,12 @@
 
 1. Initial app design.
 2. Discussing a wireframe for the app.
+   - Pictures of the App Design
+![image](https://github.com/PieroniJV/AppliedProjectFYP/assets/80922592/c82e530c-07ff-4c13-9686-8811968d0e62)
+![image](https://github.com/PieroniJV/AppliedProjectFYP/assets/80922592/ccb3dc5c-a0ed-4be5-abf1-03fda1058d2d)
+![image](https://github.com/PieroniJV/AppliedProjectFYP/assets/80922592/7a048036-6c6e-4645-81ab-f3814f02c30c)
+![image](https://github.com/PieroniJV/AppliedProjectFYP/assets/80922592/1720163c-0909-4cca-90bc-89f5def0cda4)
+
 3. Initial pages and navigation.
 * ### 19/10/2023 - Meeting 6
 
