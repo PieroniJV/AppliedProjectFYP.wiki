@@ -159,7 +159,7 @@
 	2. Setup AWS
 	3. Complete Tech Review
 
-* ### 26/4/2024 - Project Update #2
+* ### 26/4/2024 - Concluding Meeting
 ***
 ![image](https://github.com/PieroniJV/AppliedProjectFYP/assets/80922592/47100c8d-2997-41fd-aca7-e412fe48212e)
 
